@@ -56,3 +56,11 @@ These checks did not include a full study-data rerun, independent upstream
 cohort or measurement verification, the 2,000-draw moderation bootstrap, or a
 fresh dependency installation. The tests therefore do not establish complete
 end-to-end reproduction of the manuscript results.
+
+## Revision entrypoints (10 December 2026)
+
+The validation of the additional disease-group and earlier-habit entrypoints is
+recorded in [revision_20261210/VALIDATION.md](revision_20261210/VALIDATION.md).
+It distinguishes source portability checks, focused tests and comparisons with
+the reviewed analysis results. It does not constitute a new upstream extraction
+or a rerun of every analysis in the original release.

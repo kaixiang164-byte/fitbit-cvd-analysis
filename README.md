@@ -10,6 +10,20 @@ This source-only package documents the downstream analysis. Cite the Git commit
 used for an analysis; no archival DOI has been assigned. No open-source licence
 has been selected.
 
+## Revision analyses added on 10 December 2026
+
+The [revision_20261210 package](revision_20261210/README.md) adds portable,
+CSV-based entrypoints for the disease-composition and five within-disease-group
+analyses (S17/S18 Tables), and the fixed-cohort earlier-smoking/drinking
+sensitivity (S19 Table). It documents required input columns, commands,
+dependencies, validation scope and interpretation limits. The original primary
+analysis and its definitions remain available in the root scripts.
+
+The new entrypoints use authorised prepared inputs; they do not reconstruct
+upstream eligibility, supply restricted data, or implement the outstanding
+expanded-cohort or future-EHR-contact selection analyses. Runtime outputs must
+be written outside the source-only repository and reviewed before any sharing.
+
 ## Scope
 
 The statistical workflow starts from a prepared participant-level cohort. It does not
